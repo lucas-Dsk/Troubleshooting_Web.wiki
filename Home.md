@@ -17,7 +17,7 @@
    - Sur le résolveur DNS : lancer la commande "named -g" dans le répertoire /etc/bind/.
    - Sur le serveur mail : postfix start et dovecot 
 
-<img width="1274" height="1020" alt="image" src="https://github.com/user-attachments/assets/0ad42d33-4ad4-4162-b207-599d41bf70b4" />
+<img width="923" height="77" alt="image" src="https://github.com/user-attachments/assets/bfc43f6b-a6e1-4876-b1df-3e544b637cf0" />
 
 - Pour mettre en évidence le bug, ouvrir une console sur le poste "direction" et simuler une navigation Web via un "ping [www.google.com](http://www.google.com/)" : Le ping échoue.
 
