@@ -7,7 +7,7 @@
 ---
 
 # 1. Bug Report
-- Retour du client : Le directeur se plaint de problèmes de connexions internet ou d'accès au service de l'entreprise.
+- Retour du client : Les employés savent consulter leurs emails via mutt, mais n'arrivent pas à en envoyer. 
 
 - Le bug est reproductible en utilisant la simulation GNS3 fournie. Pour cela :
 
