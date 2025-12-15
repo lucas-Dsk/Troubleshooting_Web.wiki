@@ -15,6 +15,8 @@
    - Démarrer les deux postes clients et les deux serveurs.
    - Sur le serveur DHCP : lancer la commande "dhcpd -d" dans le répertoire /etc/dhcp/.
    - Sur le résolveur DNS : lancer la commande "named -g" dans le répertoire /etc/bind/.
+   - Sur le serveur mail : postfix start et dovecot 
+
 <img width="628" height="441" alt="image" src="https://github.com/user-attachments/assets/2d5e9b51-3a0f-4544-acd0-75adea411692" />
 
 - Pour mettre en évidence le bug, ouvrir une console sur le poste "direction" et simuler une navigation Web via un "ping [www.google.com](http://www.google.com/)" : Le ping échoue.
