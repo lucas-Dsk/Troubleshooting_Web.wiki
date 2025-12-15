@@ -1,7 +1,7 @@
-# Troubleshooting DNS 1
+# Troubleshooting Mail 1
 
 - **Auteur(s)** : Desbeek Lucas
-- **Date** : 24/11/2025
+- **Date** : 15/12/2025
 - **Usage des IAGs** : mise en forme uniquement.
 
 ---
