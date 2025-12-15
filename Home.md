@@ -38,11 +38,11 @@ Pour vérifier la connectivité Internet, on effectue un ping vers un hôte dist
 
 <img width="907" height="253" alt="image" src="https://github.com/user-attachments/assets/8e11fbf1-17ed-4778-8b35-2d6fa1039bc7" />
 Conclusion : le poste du directeur dispose d'une connectivité IP valide
-### Couche Transport
-- On vérifie que le serveur DNS est bien à l'écoute sur le port 53 avec netstat : 
-<img width="972" height="333" alt="image" src="https://github.com/user-attachments/assets/4453f679-f74f-4e55-85b1-d9192d7c502b" />
-On constate que le port 53 est bien à l'écoute en TCP et en UDP donc le problème ne vient de là.
 
+### Couche Transport
+- 
+<img width="747" height="241" alt="image" src="https://github.com/user-attachments/assets/359e7bb1-dc07-410e-a6bf-a53b7ac49d74" />
+> 
 
 ### Couche Applicative 
 Comme nous soupçonnons que notre problème vient du DNS, nous allons vérifier la couche applicative : 
