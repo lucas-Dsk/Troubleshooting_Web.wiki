@@ -36,8 +36,7 @@ Pour vérifier la connectivité Internet, on effectue un ping vers un hôte dist
 
 => Résultat obtenu : La machine distante (IP 8.8.8.8) a bien répondu aux sondes Ping 
 
-<img width="751" height="266" alt="image" src="https://github.com/user-attachments/assets/5d293352-a008-4d56-bb6a-99d23195c015" />
-
+<img width="907" height="253" alt="image" src="https://github.com/user-attachments/assets/8e11fbf1-17ed-4778-8b35-2d6fa1039bc7" />
 Conclusion : le poste du directeur dispose d'une connectivité IP valide
 ### Couche Transport
 - On vérifie que le serveur DNS est bien à l'écoute sur le port 53 avec netstat : 
