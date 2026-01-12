@@ -1,7 +1,7 @@
 # Troubleshooting Web 2
 
 - **Auteur(s)** : Desbeek Lucas
-- **Date** : 12/01/2025
+- **Date** : 12/01/2026
 - **Usage des IAGs** : mise en forme/orthographe 
 
 ---
