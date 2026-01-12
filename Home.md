@@ -38,7 +38,6 @@
 <img width="1505" height="707" alt="image" src="https://github.com/user-attachments/assets/b7c85dae-3ab6-49ca-a720-ef28a98de160" />
 
 
-
 # 2. Collecte des symptômes
 
 Grâce aux premières observations menées ci-dessus nous pouvons déjà avoir quelques théories sur le bug à corriger. En effet cela pourrais être soit un problème de nom renseigner dans le Virtual Host ou alors une erreur de chemin menant jusqu'au site en question. 
@@ -56,19 +55,27 @@ Tout d'abord vérifions si le serveur écoute sur le/les bon(s) port(s) pour cel
 
 Nous pouvons voir que le serveur écoute sur le port 80 qui est comme nous pouvons le voir avec la commande apache2ctl -S est bien le port des Virtuals Hosts.
 
+Le problème ne venant pas des ports essayons maintenant d'aller voir si le fichier index.html se trouve au bon endroit. 
 
+<img width="318" height="45" alt="image" src="https://github.com/user-attachments/assets/4b65c288-f69a-4e90-bed8-b47c7a7d0148" />
+
+Comme nous pouvons le voir sur l'image ci-dessus le fichier index.html se situe au bon endroit pour le Virtual Host. L'erreur doit donc probablement venir du fichier de configuration du Virtual Host pour la page www.woodytoys.lab.
 # 3.identification du problème
-Allons maintenant voir dans le fichier de configuration:
-<img width="778" height="296" alt="image" src="https://github.com/user-attachments/assets/9ea1abad-2d7c-4f65-b842-58c744dec872" />
+Allons maintenant voir dans le fichier de configuration concerné:
 
-Nous constatons que l'adresse du réseaux indiquer dans le allow-recursion est la mauvaise Adresse. Elle n'est pas censé être 192.168.1.0/24 mais 192.168.0.0/24. L'erreur vient donc de là : le réseaux en question n'a juste pas le droit d'interroger le resolveur.
+<img width="1026" height="497" alt="image" src="https://github.com/user-attachments/assets/5846c5be-f784-4e2f-8aa2-85d69a782898" />
+
+
+En arrivant de le fichier quelque chose me saute directement au yeux, le DirectoryIndex porte ici un autre nom qu'index.html ce qui a pour conséquence que le serveur ne peut trouver le fichier index.html car il cherche un fichier nommé home.html.
 
 
 # 4. Proposition de solution
-Le problème peut être régler très rapidement. Il suffit de modifier l'adresse incorrect pas l'adresse du réseaux ( 192.168.1.0 en 192.168.0.0):
-<img width="527" height="296" alt="image" src="https://github.com/user-attachments/assets/217a10d6-7f58-444c-ab5d-33d35b4ef8e0" />
+Le problème peut être régler très rapidement et ce de 2 manières. Il suffit de modifier le DirectoryIndex et d'écrire index.html ou d'aller modifier le nom du fichier se trouvant dans var/www/html/www en home.html. Pour ma part j'ai choisi la première option car me trouvant déjà dans le dossier de configuration cela était plus simple. Une fois cela fait, ne pas oublier de redémarrer le serveur en question.
 
-Vérifions maintenant si le problème est résolu après avoir redémarrer le résolveur bien évidement : 
+<img width="767" height="416" alt="image" src="https://github.com/user-attachments/assets/a8d19c85-b985-4c7d-a45a-396c1f62056f" />
+ 
+
+Vérifions maintenant si le problème est résolu après avoir redémarrer le serveur www bien évidement : 
 <img width="823" height="241" alt="image" src="https://github.com/user-attachments/assets/8f259611-355d-4e46-b8ca-30dfc295ed2a" />
 
 Nous pouvons constater que le ping vers www.google.com passe et que les utilisateurs vont pouvoir à nouveau naviguer sur Internet.
